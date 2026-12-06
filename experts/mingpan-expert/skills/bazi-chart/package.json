@@ -1,0 +1,15 @@
+{
+  "name": "bazi-chart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "八字（四柱）排盘分析技能 —— 输入阳历/农历生日+时辰+性别，自动按节气推算四柱，输出十神、五行强弱、喜用神、大运、神煞、刑冲合害、流年。纯本地 lunar-javascript 计算，离线可用。",
+  "scripts": {
+    "bazi": "tsx scripts/bazi.ts"
+  },
+  "dependencies": {
+    "lunar-javascript": "^1.7.3"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  }
+}

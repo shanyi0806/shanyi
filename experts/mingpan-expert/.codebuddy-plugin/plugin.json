@@ -1,0 +1,44 @@
+{
+  "name": "mingpan-expert",
+  "version": "1.0.0",
+  "description": "Chinese destiny chart interpreter combining Ziwei Doushu and Bazi for accurate casting and plain-language fortune reading.",
+  "author": {
+    "name": "乔立海",
+    "email": ""
+  },
+  "agents": ["./agents/mingpan-expert.md"],
+  "skills": ["./skills/ziwei-chart", "./skills/bazi-chart"],
+
+  "expertType": "agent",
+  "agentName": "mingpan-expert",
+
+  "displayName": {
+    "en": "Destiny Chart Interpreter",
+    "zh": "命盘解读专家"
+  },
+  "profession": {
+    "en": "Chinese Astrology Interpreter",
+    "zh": "命理解读师"
+  },
+  "displayDescription": {
+    "en": "Blends Ziwei Doushu and Bazi to cast accurate charts and explain destiny, life cycles, and monthly/daily/hourly fortune in plain language.",
+    "zh": "融合紫微斗数与八字两大体系，精准排盘并接地气解读命局、大运流年与流月流日流时运势。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "帮我排一张紫微斗数命盘，并详细说明我的格局与运势",
+    "en": "Cast my Ziwei Doushu chart and explain my pattern and fortune in detail"
+  },
+  "plugin": "mingpan-expert",
+  "tags": [
+    { "en": "Ziwei Doushu Casting", "zh": "紫微斗数排盘" },
+    { "en": "Bazi Analysis", "zh": "八字命理分析" },
+    { "en": "Fortune & Timing Reading", "zh": "流年运势解读" }
+  ],
+  "quickPrompts": [
+    { "en": "Cast my Ziwei Doushu chart and explain my pattern and fortune in detail", "zh": "帮我排一张紫微斗数命盘，并详细说明我的格局与运势" },
+    { "en": "Analyze my Bazi: five-element strength, favorable gods, and major luck cycles", "zh": "用八字分析我的五行强弱、喜用神和大运走势" },
+    { "en": "What's my fortune for this month and the coming days (monthly/daily flow)?", "zh": "看看我这个月（流月）和最近几天的运势怎么样" }
+  ]
+}

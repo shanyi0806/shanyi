@@ -1,0 +1,16 @@
+{
+  "name": "ziwei-chart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "紫微斗数排盘技能（基于 Renhuai123/ziwei-doushu 开源引擎，已实跑验证）",
+  "scripts": {
+    "chart": "tsx scripts/chart.ts"
+  },
+  "dependencies": {
+    "iztro": "^2.5.8",
+    "lunar-javascript": "^1.7.3"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  }
+}
