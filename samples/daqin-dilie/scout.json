@@ -1,0 +1,38 @@
+{
+  "query": "大秦帝国",
+  "author": "孙皓晖",
+  "scanned_dirs": [
+    "D:\\WorkBuddy\\work",
+    "D:\\WorkBuddy\\skills\\book-av-expert\\books",
+    "D:\\Program Files\\workbuddy"
+  ],
+  "scanned_at": "2026-11-24T20:26:48",
+  "local_candidates": [],
+  "web_candidates": [
+    {
+      "title": "大秦帝国·黑色裂变",
+      "author": "孙皓晖",
+      "year": "2008",
+      "publisher": "河南文艺出版社",
+      "source_url": "https://www.qidian.com/bqd/qbpeycvxuros",
+      "summary": "六部曲第一部。秦孝公与商鞅变法图强，秦国由弱变强。全书以公元前362年少梁之战为楔子。"
+    },
+    {
+      "title": "黑色裂变 第一章 六国谋秦",
+      "author": "孙皓晖",
+      "year": "2019",
+      "source_url": "https://www.xingyueboke.com/daqindiguo1/104142.html",
+      "summary": "第一章正文：魏国上将军庞涓秘密策划六国会盟，图谋瓜分秦国；大梁城因迁都传闻全城狂欢。"
+    },
+    {
+      "title": "大秦帝国(1-4部) 第一部 总述与楔子",
+      "author": "孙皓晖",
+      "source_url": "http://m.lilacbbs.com/bbscon.php?bid=102&id=6037",
+      "summary": "楔子全文：少梁之战，秦献公中狼毒箭，嫡子嬴渠梁即位为秦孝公。"
+    }
+  ],
+  "ima_candidates": [],
+  "github_candidates": [],
+  "hints": [],
+  "instruction": "Agent 请补充：① web_candidates（WebSearch 查书名+作者+版本+目录+书评）；② ima_candidates（知识库检索同名书/读书笔记）；③ github_candidates（搜书名笔记/解读仓库）。填完后再运行 decide。"
+}

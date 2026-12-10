@@ -1,0 +1,20 @@
+{
+  "query": "大秦帝国",
+  "author": "孙皓晖",
+  "need_user_confirm": false,
+  "reasons": [],
+  "selected": {
+    "title": "大秦帝国·黑色裂变",
+    "author": "孙皓晖",
+    "year": "2008",
+    "publisher": "河南文艺出版社",
+    "source_url": "https://www.qidian.com/bqd/qbpeycvxuros",
+    "summary": "六部曲第一部。秦孝公与商鞅变法图强，秦国由弱变强。全书以公元前362年少梁之战为楔子。"
+  },
+  "candidate_counts": {
+    "local": 0,
+    "web": 3,
+    "ima": 0,
+    "github": 0
+  }
+}
